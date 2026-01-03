@@ -1,0 +1,32 @@
+Testing Production Variants
+============================================================
+Variant 1 (variant-name-2):
+  Invoked: variant-name-2
+  Prediction: 2
+
+
+Variant 2 (variant-name-3):
+  Invoked: variant-name-3
+  Prediction: 2
+
+
+============================================================
+Traffic Distribution Test (20 requests without TargetVariant)
+Distribution is based on the InitialVariantWeight of each variant
+
+Results:
+  variant-name-2: 8 requests (40%)
+  variant-name-3: 12 requests (60%)
+
+============================================================
+Endpoint Configuration Details
+
+variant-name-2:
+  Instance Type: N/A
+  Instance Count: 1
+  Variant Weight: 1.0
+
+variant-name-3:
+  Instance Type: N/A
+  Instance Count: 1
+  Variant Weight: 1.0
